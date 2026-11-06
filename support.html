@@ -101,13 +101,15 @@
         </div>
 
         <h2>Getting Started</h2>
-        <p>After launching NotchCue, you'll see a small icon in your menu bar. Click it to:</p>
+        <p>After launching NotchCue, you'll see a small <strong>NC</strong> icon in your menu bar. Click it to:</p>
         <ul>
-            <li><strong>Open Script...</strong> &mdash; Load a .txt, .md, or .docx file</li>
-            <li><strong>Paste Script</strong> &mdash; Use text from your clipboard</li>
-            <li><strong>Edit Script</strong> &mdash; Type or edit a script directly</li>
+            <li><strong>Library&hellip;</strong> &mdash; Browse, search and preview your saved scripts</li>
+            <li><strong>New Script&hellip;</strong> &mdash; Type or paste a script in the editor</li>
+            <li><strong>Open Script File&hellip;</strong> &mdash; Import a .txt, .md, or .docx file</li>
+            <li><strong>Paste Script</strong> &mdash; Start a new script from your clipboard</li>
         </ul>
-        <p>Once a script is loaded, a pill appears at the notch. Click it or press <code>Space</code> to start scrolling.</p>
+        <p>Once a script is loaded, a small cue tab appears under the notch. Click it to open the library, or choose <strong>Play</strong> from the menu. A three-second countdown runs before the first line so you can look at the camera.</p>
+        <p>While reading, the current paragraph is held bright in the middle of the panel with the paragraphs around it dimmed. Drag the grip in the panel's bottom-right corner to resize it; the panel stays centred on the notch.</p>
 
         <h2>Keyboard Shortcuts</h2>
         <table class="shortcut-table">
@@ -115,29 +117,32 @@
                 <tr><th>Key</th><th>Action</th></tr>
             </thead>
             <tbody>
-                <tr><td><code>Space</code></td><td>Play / Pause</td></tr>
+                <tr><td><code>Space</code></td><td>Play / Pause (also cancels the countdown)</td></tr>
                 <tr><td><code>↑</code> / <code>↓</code></td><td>Speed up / slow down</td></tr>
-                <tr><td><code>←</code> / <code>→</code></td><td>Jump back / forward</td></tr>
+                <tr><td><code>←</code> / <code>→</code></td><td>Jump to the previous / next paragraph</td></tr>
                 <tr><td><code>⌘R</code></td><td>Restart from beginning</td></tr>
-                <tr><td><code>Esc</code></td><td>Collapse panel</td></tr>
-                <tr><td><code>⌘H</code></td><td>Hide / show prompter</td></tr>
+                <tr><td><code>Esc</code></td><td>Collapse the panel back to the cue tab</td></tr>
+                <tr><td><code>⌘↩</code></td><td>Save &amp; start (in the editor)</td></tr>
             </tbody>
         </table>
+        <p>These work while NotchCue is the active app. The version downloaded from this site also offers <code>⌥Space</code>, <code>⌥↑</code>/<code>⌥↓</code> and <code>⌥←</code>/<code>⌥→</code> that work while your meeting app is in front; macOS will ask once for Accessibility access to enable them.</p>
 
         <h2>Settings</h2>
         <p>All settings are accessible from the menu bar icon:</p>
         <ul>
-            <li><strong>Speed</strong> &mdash; 0.25x to 4.0x scroll speed</li>
-            <li><strong>Font Size</strong> &mdash; 16pt to 36pt</li>
+            <li><strong>Speed</strong> &mdash; 0.5x to 2.0x multiplier on your pace</li>
+            <li><strong>Pace</strong> &mdash; 100 to 180 words per minute; this sets how fast the script scrolls and the time estimates in the library</li>
+            <li><strong>Font Size</strong> &mdash; 22pt to 36pt</li>
             <li><strong>Opacity</strong> &mdash; 50% to 100% panel background opacity</li>
         </ul>
 
         <h2>Tips</h2>
         <ul>
             <li>Use the scroll wheel or trackpad to manually override auto-scroll &mdash; it resumes automatically after 2 seconds</li>
-            <li>Drag the pill bar to reposition the teleprompter, double-click to snap it back to the notch</li>
-            <li>NotchCue is invisible during screen recordings, screen sharing, and AirPlay</li>
-            <li>On Macs without a notch, NotchCue appears as a floating pill at the top of the screen</li>
+            <li>Drag the panel's header to reposition the teleprompter, double-click it to snap back to the notch</li>
+            <li>Right-click a script in the library to edit or delete it; <code>↑</code>/<code>↓</code> and <code>↩</code> select and start one from the keyboard</li>
+            <li>NotchCue is excluded from screen recordings and screen sharing &mdash; check your meeting app's preview the first time you use it</li>
+            <li>On Macs without a notch, the panel hangs from the top edge of the screen instead</li>
         </ul>
 
         <h2>Requirements</h2>
